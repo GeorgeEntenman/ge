@@ -4,10 +4,11 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    tools:context="com.hfad.catchat.InboxFragment"
+    tools:context=".InboxFragment"
     >
     <TextView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:text="Inbox" />
+        android:text="Inbox"
+        />
 </LinearLayout>
